@@ -1,0 +1,15 @@
+{
+  "default_branch": "main",
+  "services": {
+    "payments-api": {
+      "github_repo": "acme/payments-api",
+      "default_branch": "main",
+      "cursor_project_path": "/workspace/payments-api"
+    },
+    "orders-worker": {
+      "github_repo": "acme/orders-worker",
+      "default_branch": "main",
+      "cursor_project_path": "/workspace/orders-worker"
+    }
+  }
+}
